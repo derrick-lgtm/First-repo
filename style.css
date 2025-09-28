@@ -1,0 +1,11 @@
+rating-card{
+            background: transparent;
+            box-shadow: non;
+            padding: 1em;
+            border-radius: 10px;
+           }
+rating-number{
+            font-size: 2em;
+            font-weight: bold;
+            margin: 0;
+            }
